@@ -1,0 +1,63 @@
+{
+  "schema": "phase1-prose-mask-v1",
+  "histories": {
+    "2849": [
+      {
+        "source_sha256": "f12ae5d5ce15b92aab4ec5dc954e2240f6acc8ca5ab4f8b0c857908bd9b94ca8",
+        "remove_lines": [[3, 3], [6, 6]]
+      },
+      {
+        "source_sha256": "3ac131307c107f3e7f2a8d8a008f6c5d1b58456756ec750175f3f8259e6b4a5f",
+        "remove_lines": [[3, 3], [7, 7]]
+      },
+      {
+        "source_sha256": "ab326f786c0ac4bf6452ea140b91db4e1babc7692418576edb0786c408d41b7c",
+        "remove_lines": []
+      }
+    ],
+    "2919": [
+      {
+        "source_sha256": "86f04da4ab411737b7309805e93c2aaede5cf3161a256b0a86584d9bc6899a36",
+        "remove_lines": [[3, 3], [22, 22], [33, 33], [47, 47], [67, 67]]
+      }
+    ],
+    "3196": [
+      {
+        "source_sha256": "f751accef15b5685354ae9ac3326a75f80547c04f9710344c4c903e811bc7faa",
+        "remove_lines": [[10, 10], [14, 14], [40, 40]]
+      },
+      {
+        "source_sha256": "369027b9d5fdbefaf755a4ea7eccf1af8dbeb9031d653ba15599a51e15cb1e08",
+        "remove_lines": [[21, 21]]
+      },
+      {
+        "source_sha256": "27ab1c7c8b39c78c019e4b26212bd3200672349f3fdf55c8d9f750635daea3fc",
+        "remove_lines": [[5, 5], [15, 15], [23, 23], [80, 80], [82, 82], [87, 87], [103, 103], [116, 116], [119, 119], [121, 121], [123, 124], [126, 126], [128, 128], [131, 131], [136, 136], [138, 138], [147, 147]]
+      }
+    ],
+    "3243": [
+      {
+        "source_sha256": "94afc85ee0c888b7f5dde55df800fc466022eb1e281a5cf371b43b09e3964db7",
+        "remove_lines": [[12, 12], [14, 14], [30, 31], [33, 33], [42, 42], [44, 44], [72, 72]]
+      },
+      {
+        "source_sha256": "1f44bfc86079cab3a06f8935d647817ccc3b337a9ae64440fd5ecbcf971a76c0",
+        "remove_lines": [[3, 3]]
+      }
+    ],
+    "3261": [
+      {
+        "source_sha256": "4acbebedee4deb02676bc2838395715a850c03ea214f6eac3728b750cb2f0578",
+        "remove_lines": [[6, 6], [11, 11], [27, 27], [29, 29], [43, 43], [47, 47], [51, 51], [57, 57], [68, 68], [101, 101], [107, 107], [139, 139]]
+      },
+      {
+        "source_sha256": "51a31c3a05e03fad382808d2392a474166aa8d2d626dcd2f8509cd2ecaa994ae",
+        "remove_lines": []
+      },
+      {
+        "source_sha256": "a315f71ec70363ffbc30c81704a28e84ea9cc705f45a15bd213a3abb0d0d83d2",
+        "remove_lines": [[58, 58], [61, 61], [86, 86], [94, 94]]
+      }
+    ]
+  }
+}

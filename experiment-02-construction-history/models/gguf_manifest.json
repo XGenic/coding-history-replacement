@@ -1,0 +1,40 @@
+{
+  "qwen": {
+    "hf_id": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "path": "models/qwen3.5-9b-q8_0.gguf",
+    "sha256": "74a0f6b8f046ca0875c51de459f82e22bf86f1be830691c0abe726aa4e0c2420",
+    "size_bytes": 9786060704,
+    "outtype": "q8_0",
+    "llama_cpp_commit": "620d2225cc436ab0b001e3200e590e3b286ef9ab",
+    "text_only": true,
+    "converter_packages": {
+      "torch": "2.11.0+cpu",
+      "transformers": "4.57.6",
+      "numpy": "2.2.6",
+      "gguf": "0.19.0",
+      "sentencepiece": "0.2.2",
+      "protobuf": "4.25.9",
+      "huggingface_hub": "0.36.2"
+    }
+  },
+  "ministral": {
+    "hf_id": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+    "revision": "f6fae9795746f63c9be8344932f01275f3c63734",
+    "path": "models/ministral-3-8b-instruct-2512-q8_0.gguf",
+    "sha256": "da9a3166f5ca6e93d5d655ecd623c4d26c961f379d1b9ce5b892b6db86f7505f",
+    "size_bytes": 9028872032,
+    "outtype": "q8_0",
+    "llama_cpp_commit": "620d2225cc436ab0b001e3200e590e3b286ef9ab",
+    "text_only": true,
+    "converter_packages": {
+      "torch": "2.11.0+cpu",
+      "transformers": "4.57.6",
+      "numpy": "2.2.6",
+      "gguf": "0.19.0",
+      "sentencepiece": "0.2.2",
+      "protobuf": "4.25.9",
+      "huggingface_hub": "0.36.2"
+    }
+  }
+}

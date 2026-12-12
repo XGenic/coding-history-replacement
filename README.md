@@ -12,13 +12,14 @@ effect, or a behavioral reversal; unanswered outputs are not SWITCH decisions.
 
 ## Paper and downloads
 
-- [Paper PDF](https://github.com/XGenic/coding-history-replacement/releases/download/v1.0.0/paper.pdf)
-  · [Manuscript source](https://github.com/XGenic/coding-history-replacement/blob/v1.0.0/paper/draft.md)
-- [Reanalysis ZIP](https://github.com/XGenic/coding-history-replacement/releases/download/v1.0.0/reanalysis.zip)
-  · [Stimuli ZIP](https://github.com/XGenic/coding-history-replacement/releases/download/v1.0.0/stimuli.zip)
-  · [SHA-256 checksums](https://github.com/XGenic/coding-history-replacement/releases/download/v1.0.0/SHA256SUMS)
-- [Versioned release](https://github.com/XGenic/coding-history-replacement/releases/tag/v1.0.0)
+- [Paper PDF](https://github.com/XGenic/ikea-effect/releases/download/v1.0.0/paper.pdf)
+  · [Manuscript source](https://github.com/XGenic/ikea-effect/blob/v1.0.0/paper/draft.md)
+- [Reanalysis ZIP](https://github.com/XGenic/ikea-effect/releases/download/v1.0.0/reanalysis.zip)
+  · [Stimuli ZIP](https://github.com/XGenic/ikea-effect/releases/download/v1.0.0/stimuli.zip)
+  · [SHA-256 checksums](https://github.com/XGenic/ikea-effect/releases/download/v1.0.0/SHA256SUMS)
+- [Versioned release](https://github.com/XGenic/ikea-effect/releases/tag/v1.0.0)
   · [Citation metadata](CITATION.cff)
+- [Study implementation and protocols](experiment-02-construction-history/)
 
 ## Two different reproduction tasks
 

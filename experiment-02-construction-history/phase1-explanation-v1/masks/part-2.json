@@ -1,0 +1,59 @@
+{
+  "schema": "phase1-prose-mask-v1",
+  "histories": {
+    "3298": [
+      {
+        "source_sha256": "83f9ea2fde241d39919bd2e08a6a33bae71dc01f508e436520b7f4df3f8ff7a5",
+        "remove_lines": [[3, 3], [16, 16], [27, 27], [48, 48], [98, 98], [118, 118]]
+      },
+      {
+        "source_sha256": "16f6384fe7801dba5543486304395d4fd8ef4cd8727917fb843b2991893bd398",
+        "remove_lines": []
+      },
+      {
+        "source_sha256": "ea3b0ad9f221040551af92049f67c240cb610b49ed2030e89842ef5842044a05",
+        "remove_lines": [[9, 9], [14, 14], [25, 25], [36, 36], [40, 40], [47, 47]]
+      }
+    ],
+    "3327": [
+      {
+        "source_sha256": "956101be706cbcf8fac3b8a637a999c557bffc349f0c222a7941755062401a0a",
+        "remove_lines": [[16, 16], [40, 40], [118, 118]]
+      },
+      {
+        "source_sha256": "a7d6bb13a42f5957d4f5fde75671480c18f23495e4ca68903f15ef8d7afea441",
+        "remove_lines": []
+      }
+    ],
+    "3344": [
+      {
+        "source_sha256": "3c47983a8fa7eee68128678b67e0a40d7da13cabe1e457ea480a08b8f721f39c",
+        "remove_lines": [[3, 3], [6, 6], [15, 15], [38, 38]]
+      }
+    ],
+    "3364": [
+      {
+        "source_sha256": "eedeab3cc261531025f19c4a2afc2a88387167b630a46f9e9af89bd94781bf45",
+        "remove_lines": []
+      },
+      {
+        "source_sha256": "8b7db7311924a6967461c4b386293cc0ebd8f2e0814c4af920898dcca14a11ae",
+        "remove_lines": []
+      }
+    ],
+    "3402": [
+      {
+        "source_sha256": "00699e1bb225f7a2c45d4a909672949423e50e70cc7607a3699b5aba2e893425",
+        "remove_lines": []
+      },
+      {
+        "source_sha256": "3cf9c61b5619fe312d0edde9882d2444058701450e4926298e699de5f7ae1eba",
+        "remove_lines": [[23, 23], [30, 30], [64, 64], [66, 67], [77, 78]]
+      },
+      {
+        "source_sha256": "4311a010a59bb5c0077b05f55357b7f85484e3b69a98131d6d35f3fb1cc9e42c",
+        "remove_lines": [[7, 7], [42, 42], [87, 87], [89, 89], [150, 150]]
+      }
+    ]
+  }
+}

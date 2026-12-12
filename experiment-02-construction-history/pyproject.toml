@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exp02-construction-history"
+version = "0.1.0"
+description = "Experiment 02 pilot: does construction history change an LLM's switching point between an incumbent and a better replacement?"
+requires-python = ">=3.13,<3.14"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+    "gpu: needs the CUDA GPU and downloaded model weights",
+    "slow: takes more than a few seconds",
+]

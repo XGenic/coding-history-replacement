@@ -18,12 +18,12 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/XGenic/coding-history-replacement/releases/tag/v1.0.0",
+      "identifier": "https://github.com/XGenic/ikea-effect/releases/tag/v1.0.0",
       "relation": "isIdenticalTo",
       "scheme": "url"
     },
     {
-      "identifier": "https://github.com/XGenic/coding-history-replacement",
+      "identifier": "https://github.com/XGenic/ikea-effect",
       "relation": "isVersionOf",
       "scheme": "url"
     }

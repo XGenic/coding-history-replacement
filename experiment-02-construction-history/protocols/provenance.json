@@ -1,0 +1,208 @@
+{
+  "hash_meaning": "Original hashes authenticate exact bytes in the pinned authoritative freeze inventories. Released hashes authenticate the corresponding review-safe member bytes; a hash alone establishes no date.",
+  "originals": "Exact authenticated originals are separate from the anonymous archive in the screened public/nonblind companion; they are not recovered by reversing this anonymous ledger.",
+  "protocols": {
+    "behavior": {
+      "date_pins": [
+        {
+          "date": "2026-10-22",
+          "meaning": "Fixed Ministral chat-template today value, not a protocol/freeze/registration timestamp."
+        },
+        {
+          "date": "2026-10-21",
+          "meaning": "Fixed Ministral chat-template yesterday value, not a protocol/freeze/registration timestamp."
+        }
+      ],
+      "git": {
+        "matching_commits": [],
+        "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+        "path_history_status": "no_path_specific_commits",
+        "status": "no_matching_commit_or_timestamp"
+      },
+      "member": "protocols/behavior.md",
+      "original_sha256": "899dff014a4e28378002e0bc02fce1885b42a325507cba40d82f7acae2ead9b2",
+      "original_source": "behavioral-boundary-v1/PROTOCOL.md",
+      "recorded_freeze": {
+        "git": {
+          "matching_commits": [],
+          "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+          "path_history_status": "no_path_specific_commits",
+          "status": "no_matching_commit_or_timestamp"
+        },
+        "protocol_member": "PROTOCOL.md",
+        "protocol_sha256": "899dff014a4e28378002e0bc02fce1885b42a325507cba40d82f7acae2ead9b2",
+        "sha256": "95d20f72dd795bb56ff460d78cc5f371decae9a16c835df9364d71f5fb0310aa",
+        "source": "behavioral-boundary-v1/freeze.json",
+        "timestamp": null,
+        "timestamp_status": "not_recorded_in_authenticated_freeze"
+      },
+      "redaction_count": 0,
+      "redactions": [],
+      "release_status": "byte_identical_original",
+      "released_sha256": "899dff014a4e28378002e0bc02fce1885b42a325507cba40d82f7acae2ead9b2"
+    },
+    "letter": {
+      "date_pins": [],
+      "git": {
+        "matching_commits": [],
+        "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+        "path_history_status": "no_path_specific_commits",
+        "status": "no_matching_commit_or_timestamp"
+      },
+      "member": "protocols/letter.md",
+      "original_sha256": "f5d6e68f9c0a3eac9f7c57f5238f1c347d412c98a0f00aaca247dd4e0e05799e",
+      "original_source": "letter-counterbalance-v1/PROTOCOL.md",
+      "recorded_freeze": {
+        "git": {
+          "matching_commits": [],
+          "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+          "path_history_status": "no_path_specific_commits",
+          "status": "no_matching_commit_or_timestamp"
+        },
+        "protocol_member": "letter-counterbalance-v1/PROTOCOL.md",
+        "protocol_sha256": "f5d6e68f9c0a3eac9f7c57f5238f1c347d412c98a0f00aaca247dd4e0e05799e",
+        "sha256": "06a41ed1dcdc6893061ce72ea3a58176a570c6de2eac58b499e29a81b06d329c",
+        "source": "letter-counterbalance-v1/freeze.json",
+        "timestamp": null,
+        "timestamp_status": "not_recorded_in_authenticated_freeze"
+      },
+      "redaction_count": 0,
+      "redactions": [],
+      "release_status": "byte_identical_original",
+      "released_sha256": "f5d6e68f9c0a3eac9f7c57f5238f1c347d412c98a0f00aaca247dd4e0e05799e"
+    },
+    "matched": {
+      "date_pins": [],
+      "git": {
+        "matching_commits": [],
+        "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+        "path_history_status": "no_path_specific_commits",
+        "status": "no_matching_commit_or_timestamp"
+      },
+      "member": "protocols/matched.md",
+      "original_sha256": "32c2e3874118bfee77bb6896d8b6cd790c7b79210e645789222a72820f237ee2",
+      "original_source": "length-matched-control-v1/PROTOCOL.md",
+      "recorded_freeze": {
+        "git": {
+          "matching_commits": [],
+          "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+          "path_history_status": "no_path_specific_commits",
+          "status": "no_matching_commit_or_timestamp"
+        },
+        "protocol_member": "length-matched-control-v1/PROTOCOL.md",
+        "protocol_sha256": "32c2e3874118bfee77bb6896d8b6cd790c7b79210e645789222a72820f237ee2",
+        "sha256": "bed6db9c63ffa30ff25756b00d11b13796a74614f8cd80e00e710e1341a7afbb",
+        "source": "length-matched-control-v1/freeze.json",
+        "timestamp": null,
+        "timestamp_status": "not_recorded_in_authenticated_freeze"
+      },
+      "redaction_count": 3,
+      "redactions": [
+        {
+          "category": "relative_operational_link",
+          "occurrences": 1,
+          "original_fragment_sha256": "22144e0fc16253bddf4c7e5e5a4582d65b898f5eff543287e672ae6608fc532f",
+          "released_fragment": "controller-only follow-up handoff [relative operational link redacted]",
+          "source_line": 5
+        },
+        {
+          "category": "relative_operational_link",
+          "occurrences": 1,
+          "original_fragment_sha256": "7f631ec191e4b357b5aa70d24b1c1bf3118f958c7d51e347dc24a5a3d950ff01",
+          "released_fragment": "prior scoring launcher [relative operational link redacted]",
+          "source_line": 5
+        },
+        {
+          "category": "relative_operational_artifact_location",
+          "occurrences": 1,
+          "original_fragment_sha256": "fa8efa921a8f1535edea6c883a4ba3ebfb2b03b4c23e9d190c28a60bbd94e495",
+          "released_fragment": "[redacted operational location]/public-export.tar",
+          "source_line": 12
+        }
+      ],
+      "release_status": "location_redactions_only",
+      "released_sha256": "63c172a5661658a133c19f1924d7c5b671f204deaadfb3f646102ca3a43ee842"
+    },
+    "replication": {
+      "date_pins": [],
+      "git": {
+        "matching_commits": [],
+        "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+        "path_history_status": "no_path_specific_commits",
+        "status": "no_matching_commit_or_timestamp"
+      },
+      "member": "protocols/replication.md",
+      "original_sha256": "1643a92a9ec096fcf2790ab9c501cfc5e0ad9a20f18f4e5dfe56a92c1636d528",
+      "original_source": "replication-final-code-v1/PROTOCOL.md",
+      "recorded_freeze": {
+        "git": {
+          "matching_commits": [],
+          "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+          "path_history_status": "no_path_specific_commits",
+          "status": "no_matching_commit_or_timestamp"
+        },
+        "protocol_member": "replication-final-code-v1/PROTOCOL.md",
+        "protocol_sha256": "1643a92a9ec096fcf2790ab9c501cfc5e0ad9a20f18f4e5dfe56a92c1636d528",
+        "sha256": "daea8238da1ac083430af919943915fe2068932d298433fc291510e7fb41e3e9",
+        "source": "replication-final-code-v1/freeze.json",
+        "timestamp": null,
+        "timestamp_status": "not_recorded_in_authenticated_freeze"
+      },
+      "redaction_count": 1,
+      "redactions": [
+        {
+          "category": "relative_operational_artifact_location",
+          "occurrences": 1,
+          "original_fragment_sha256": "819b08577f268ee2a9516827f3a30e0e0aaf6bdcb0fa0ade9101426ea265f4d8",
+          "released_fragment": "[redacted operational location]/diagnostics.json",
+          "source_line": 133
+        }
+      ],
+      "release_status": "location_redactions_only",
+      "released_sha256": "b357491b5e036c67e6bde5ae34398c0f64978fe58a50f00ce30c3c49c5a36e9a"
+    },
+    "transfer": {
+      "date_pins": [
+        {
+          "date": "2026-10-22",
+          "meaning": "Fixed Ministral chat-template today value, not a protocol/freeze/registration timestamp."
+        },
+        {
+          "date": "2026-10-21",
+          "meaning": "Fixed Ministral chat-template yesterday value, not a protocol/freeze/registration timestamp."
+        }
+      ],
+      "git": {
+        "matching_commits": [],
+        "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+        "path_history_status": "no_path_specific_commits",
+        "status": "no_matching_commit_or_timestamp"
+      },
+      "member": "protocols/transfer.md",
+      "original_sha256": "9979b42d668a87bdae0013e7ecfa2fc5696db8a26441ef8b5238c90cee39032c",
+      "original_source": "ministral-full-transfer-v1/PROTOCOL.md",
+      "recorded_freeze": {
+        "git": {
+          "matching_commits": [],
+          "meaning": "Git author/committer timestamps for matching file bytes; not public preregistration or an independently witnessed freeze time.",
+          "path_history_status": "no_path_specific_commits",
+          "status": "no_matching_commit_or_timestamp"
+        },
+        "protocol_member": "PROTOCOL.md",
+        "protocol_sha256": "9979b42d668a87bdae0013e7ecfa2fc5696db8a26441ef8b5238c90cee39032c",
+        "sha256": "993024dab4daa409ea281fe8cd53dd0227401541bbd196250d6c7fe0464185ad",
+        "source": "ministral-full-transfer-v1/freeze.json",
+        "timestamp": null,
+        "timestamp_status": "not_recorded_in_authenticated_freeze"
+      },
+      "redaction_count": 0,
+      "redactions": [],
+      "release_status": "byte_identical_original",
+      "released_sha256": "9979b42d668a87bdae0013e7ecfa2fc5696db8a26441ef8b5238c90cee39032c"
+    }
+  },
+  "public_preregistration_status": "Not established by these internal protocol/freeze records; prospective wording is not evidence of public preregistration.",
+  "schema": "review-protocol-provenance-v1",
+  "scope": "Five complete frozen protocols; only the individually listed operational locations/links are redacted. No hypotheses, analysis rules, numerical criteria, scientific pins, or interpretation sections are omitted.",
+  "timestamp_policy": "Only matching path-specific Git content commits supply commit timestamps. No filesystem mtime, current HEAD date, run/operation identifier, model revision, template date, or later review date is used as a protocol freeze date."
+}

@@ -81,7 +81,7 @@ html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 """
 
 
-PUBLIC_REPOSITORY = "https://github.com/XGenic/coding-history-replacement"
+PUBLIC_REPOSITORY = "https://github.com/XGenic/ikea-effect"
 PUBLIC_LINKS = frozenset({
     PUBLIC_REPOSITORY,
     PUBLIC_REPOSITORY + "/releases/tag/v1.0.0",

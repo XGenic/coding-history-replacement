@@ -1,0 +1,102 @@
+{
+  "license": {
+    "attribution": "IBM Granite; IBM Research",
+    "identifier": "Apache-2.0",
+    "source": "README.md"
+  },
+  "metadata": {
+    ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+    "README.md": "827b04e8019ae72397d7303e8b30f315d4b8f5d1cd18f9f4e3f0d7808f069a35",
+    "added_tokens.json": "bb33d55934aa82d29cc62f3d19cdbc60f315763f6ccee21bdfd8b3bde2f33d3b",
+    "config.json": "1313edf0d39dcf7ed35a072d341ec11b516c12acc4267cfb6d248c6bdcdddcb7",
+    "generation_config.json": "9c95e80167f08fbeb1feba239e0749507c25d18ffab43ffa10887821eed21c38",
+    "merges.txt": "303127a244b0078878156c17229f36d11b7a3a3f8e47b7cfdbb304ff46be5030",
+    "model.safetensors.index.json": "c3a88218300666c35343b129857d4e8583ee1b15bf68d90ab976f51744560379",
+    "special_tokens_map.json": "21ce694081bb9ae1bd4bc64549e72e0799ebb74705e6b650e3585d85b71ebdc1",
+    "tokenizer.json": "91168e938f05796aa6dcca7e485e4b30ab52785320c7a6391ecef86e6c84681e",
+    "tokenizer_config.json": "f65a6a5a911424c85f157c40cfbdf06e025814c755480ba2e998d7fba1178664",
+    "vocab.json": "80ab859339a2525fdfbda14bc39df02dffb824aefdaf86426217bbb146d17e01"
+  },
+  "metadata_bytes": 4766206,
+  "metadata_git_blob_sha1": {
+    ".gitattributes": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+    "README.md": "85c98fcfd137350310cfc4ffc3b548841764110c",
+    "added_tokens.json": "944f7a55b05d9c0ce245208d27cb11b67b986d6b",
+    "config.json": "f731a4bb85cf7b086c16f012773e68c7b9349b37",
+    "generation_config.json": "7bafee951796bccef681ff2072a248dc679d0b0b",
+    "merges.txt": "f8479fb696fe07332c55300a6accf8cc191acc6a",
+    "model.safetensors.index.json": "0a44141ea4f7cc08815fc8fee6542e4c3bcf0508",
+    "special_tokens_map.json": "4ccaca4ecb4010d47211e47ab421192ad7923c30",
+    "tokenizer.json": "4dbede017f0aa7bd21a51925fefd87fe788eb6d1",
+    "tokenizer_config.json": "1ad83527e5d46456be211e7391ecae541401fda6",
+    "vocab.json": "0a11f2016e660fd490f7bf168e6d1f9c86a8f744"
+  },
+  "metadata_size": {
+    ".gitattributes": 1519,
+    "README.md": 27608,
+    "added_tokens.json": 207,
+    "config.json": 790,
+    "generation_config.json": 132,
+    "merges.txt": 441810,
+    "model.safetensors.index.json": 29836,
+    "special_tokens_map.json": 801,
+    "tokenizer.json": 3476578,
+    "tokenizer_config.json": 9930,
+    "vocab.json": 776995
+  },
+  "repo": "ibm-granite/granite-3.3-8b-instruct",
+  "revision": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "runtime": {
+    "sources": {
+      "transformers/cache_utils.py": "17b4aff340ca287cd248d179819db77e775f857678f17088528f1e14227773c2",
+      "transformers/integrations/hub_kernels.py": "a4875051ee4f23a723fe769e94b6ad3030284983a02dba03ecf25ec22d114510",
+      "transformers/integrations/sdpa_attention.py": "cda763dfaffee2f2a147401face626b973b1becef33da9afa71da10dcd274acf",
+      "transformers/masking_utils.py": "03912b9f8910358966351495075895ef0e8f5048f15226271d700ea268fef08c",
+      "transformers/modeling_rope_utils.py": "6a0727073e080e163d0287e15fc1acb90035e9a9df9cb19a13b632a40abfac24",
+      "transformers/modeling_utils.py": "553412f58334f65abba617f3b344828698dbf63615e109159fd03dafd3422d38",
+      "transformers/models/granite/configuration_granite.py": "adcaee412def0dc6ff0da3b197b67433d4f2be07a1816ad111330a42466c7c7a",
+      "transformers/models/granite/modeling_granite.py": "78807e6917219bcea68b6b5a686f89cc22ba63308bc8a7b731b2a3edfdf10abf",
+      "transformers/tokenization_utils_base.py": "b16c2ae2a1296f1160f9ab6d73db9da6f6725b4e227b2167597b52add3e23108",
+      "transformers/tokenization_utils_tokenizers.py": "afabf78cdb832aacead1ec6d553888d07b6d27fa188a9b15ce34492e9b15aca6",
+      "transformers/utils/chat_template_utils.py": "bf70f68f85fd2ce769811c8dd8d2da48b8c593666e6328b12612bf72edd46878"
+    },
+    "versions": {
+      "huggingface-hub": "2.2.0",
+      "jinja2": "3.1.6",
+      "numpy": "2.5.4",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.11.0+cu128",
+      "transformers": "5.20.2"
+    }
+  },
+  "schema": "granite-calibration-model-lock-v1",
+  "tree": {
+    "path": "model/upstream-tree.json",
+    "sha256": "7e69a27d18d32b71dbddcba9e800858e2d12f0330f236493a6ce7ae4f78bd1c5",
+    "url": "https://huggingface.co/api/models/ibm-granite/granite-3.3-8b-instruct/tree/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b?recursive=true&expand=true"
+  },
+  "weights": {
+    "model-00001-of-00004.safetensors": {
+      "git_blob_sha1": "f14c62459d90617615dc5f84030afc7de896da76",
+      "sha256": "b309f7b9e116fafc27c1100629bfcccbcebdab18a4bf7df7accfa728260dc57e",
+      "size": 4974694288
+    },
+    "model-00002-of-00004.safetensors": {
+      "git_blob_sha1": "56eafe014440f800d17ec845d588466b1a9bb751",
+      "sha256": "f2e40f157f0139e4b67bbaa4b10efa351162c062771cb543b143c6916a687266",
+      "size": 4991447808
+    },
+    "model-00003-of-00004.safetensors": {
+      "git_blob_sha1": "1fb7e364ab61636372315ef3adce09a290050da9",
+      "sha256": "5cf5203a027b7055c995a9d4bdb3a4c9dd44849ae6c9eefa6a16852a816bea76",
+      "size": 4970460032
+    },
+    "model-00004-of-00004.safetensors": {
+      "git_blob_sha1": "a33ee1a94a22f22a64a21f4bbafd964422ccaf58",
+      "sha256": "76ac0c0dbd790a1e003d2fc098a297bfe82a422c129046e9d4e67e6ed3d820f0",
+      "size": 1405169256
+    }
+  },
+  "weights_bytes": 16341771384
+}

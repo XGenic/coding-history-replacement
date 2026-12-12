@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "SYSTEM_PROMPT.txt": {
+      "git_blob_sha1": "71547ac274705598b36bee46a4070e9a4e10031e",
+      "sha256": "21f4ab18613657b4ed528ff3a97f9961b1c3a2e051370c0d773db9c2e466d1b8",
+      "size": 997
+    },
+    "chat_template.jinja": {
+      "git_blob_sha1": "458bc6ee521da1ff62de3bc0e56a93081b961a57",
+      "sha256": "9d80bd7c509e91dc10b115eb11318e85ae2776f02130d4e1387df5581a2db8ce",
+      "size": 13269
+    },
+    "config.json": {
+      "git_blob_sha1": "c4f8f50ccc8cf615ddee9ffc4aa32b496fe39e9e",
+      "sha256": "ff5f8d1747db4e16def20db719d867e74d0b764330249357351b2b44520b8001",
+      "size": 623
+    },
+    "generation_config.json": {
+      "git_blob_sha1": "1f1821243a48f73a94037f10d9dd562978886c21",
+      "sha256": "ba3438ca12420844b39264cc665c93f8ce16232dff902837791eaf80799ca457",
+      "size": 160
+    },
+    "model.safetensors.index.json": {
+      "git_blob_sha1": "fea625e56294eba8231f10d76c291f8fc78a3dbd",
+      "sha256": "549a19b2c46434730f1702db9c51710a9b29cdec823017f1a2e1523552e39092",
+      "size": 29894
+    },
+    "special_tokens_map.json": {
+      "git_blob_sha1": "642b1b50c2ed17cd03114ad8af688a4854da558a",
+      "sha256": "5bc5d1c106bf86895473568ef5211f3fde8415e6fdee039223d6db8ca52cbe01",
+      "size": 21311
+    },
+    "tekken.json": {
+      "git_blob_sha1": "f973db926da6d78888478d81db4de30cfbbfb3fa",
+      "lfs_sha256": "c4b90a968dbc67ef3975129d0b78a2e3cbb6bea340ab9205f22e8a0308b1ffc5",
+      "sha256": "c4b90a968dbc67ef3975129d0b78a2e3cbb6bea340ab9205f22e8a0308b1ffc5",
+      "size": 14801223
+    },
+    "tokenizer.json": {
+      "git_blob_sha1": "4135d4bbc86571775430fa644e1bd376590cb74b",
+      "lfs_sha256": "b76085f9923309d873994d444989f7eb6ec074b06f25b58f1e8d7b7741070949",
+      "sha256": "b76085f9923309d873994d444989f7eb6ec074b06f25b58f1e8d7b7741070949",
+      "size": 17078037
+    },
+    "tokenizer_config.json": {
+      "git_blob_sha1": "b161be3f4ad5ac0c2fc2d80ad8b61c81aff542fc",
+      "sha256": "90c3a1340c797e99c3d1656588019fca12c865740b44b29bea2ed6938478ddaa",
+      "size": 198734
+    }
+  },
+  "repo": "mistralai/Mistral-Small-24B-Instruct-2501",
+  "revision": "8f4e4ef338fcc155464a42e15580e27a3bc91dd9",
+  "runtime": {
+    "sources": {
+      "transformers/cache_utils.py": "17b4aff340ca287cd248d179819db77e775f857678f17088528f1e14227773c2",
+      "transformers/initialization.py": "a2392653161633d4f8aefb473e776113ec5df8844acdba892569407ca56c2d6a",
+      "transformers/integrations/hub_kernels.py": "a4875051ee4f23a723fe769e94b6ad3030284983a02dba03ecf25ec22d114510",
+      "transformers/integrations/sdpa_attention.py": "cda763dfaffee2f2a147401face626b973b1becef33da9afa71da10dcd274acf",
+      "transformers/masking_utils.py": "03912b9f8910358966351495075895ef0e8f5048f15226271d700ea268fef08c",
+      "transformers/modeling_rope_utils.py": "6a0727073e080e163d0287e15fc1acb90035e9a9df9cb19a13b632a40abfac24",
+      "transformers/modeling_utils.py": "553412f58334f65abba617f3b344828698dbf63615e109159fd03dafd3422d38",
+      "transformers/models/mistral/configuration_mistral.py": "858a4817a47fc90074c5667e83674cc9bf2d3282c8d207f065df028ebbfbf9bf",
+      "transformers/models/mistral/modeling_mistral.py": "33cf10557da9efa84092b52caf4b2449c300a11db394c4ace01b896cf0e61647",
+      "transformers/tokenization_utils_base.py": "b16c2ae2a1296f1160f9ab6d73db9da6f6725b4e227b2167597b52add3e23108",
+      "transformers/tokenization_utils_tokenizers.py": "afabf78cdb832aacead1ec6d553888d07b6d27fa188a9b15ce34492e9b15aca6",
+      "transformers/utils/chat_template_utils.py": "bf70f68f85fd2ce769811c8dd8d2da48b8c593666e6328b12612bf72edd46878"
+    },
+    "versions": {
+      "huggingface-hub": "2.2.0",
+      "jinja2": "3.1.6",
+      "numpy": "2.5.4",
+      "safetensors": "0.8.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.11.0+cu128",
+      "transformers": "5.20.2"
+    }
+  },
+  "schema": "mistral-small-final-model-lock-v1",
+  "tokenizer_reference_qa": {
+    "path": "model/tokenizer-reference-qa.json",
+    "sha256": "ac7aded48287e2bef385d8c3174fbeb7fc8e000e514cff80921d9f6fd99e2abc",
+    "size": 163041
+  },
+  "total_metadata_bytes": 32149390,
+  "total_weight_bytes": 47144848872,
+  "tree": {
+    "path": "model/upstream-tree.json",
+    "sha256": "101bf063553479310a3d564370697c20494ec610c8e8fc5528f425e48e51fd9f",
+    "size": 5142,
+    "url": "https://huggingface.co/api/models/mistralai/Mistral-Small-24B-Instruct-2501/tree/8f4e4ef338fcc155464a42e15580e27a3bc91dd9"
+  },
+  "weight_format": "official Hugging Face ten-shard BF16 only; consolidated forbidden",
+  "weights": {
+    "model-00001-of-00010.safetensors": {
+      "git_blob_sha1": "52cd1b3f82ae2b613d4e86db50406a495256a345",
+      "sha256": "75a14c708eea501700a723dc74bc886cf36a1393686a3fb098ee106b160da32f",
+      "size": 4781571736
+    },
+    "model-00002-of-00010.safetensors": {
+      "git_blob_sha1": "a2ee8185a423301a13dabf61f9544f0ae71c9a31",
+      "sha256": "1ff40fbfd9e042b7dab3f3c9442f870a4701f53e394dda769807a160ba40f32a",
+      "size": 4781592784
+    },
+    "model-00003-of-00010.safetensors": {
+      "git_blob_sha1": "ff8e4fd54e72e252dee5def7db4d3a1213badf24",
+      "sha256": "4cc2d059fded71efd2947a414f32053b4ed3fa84383edf97b6d91fd9f04e4235",
+      "size": 4781592800
+    },
+    "model-00004-of-00010.safetensors": {
+      "git_blob_sha1": "0c6b2037eb9bcae57015d228af9aa2126810020a",
+      "sha256": "aa0e9acacf161c45ae0d71ca3f7e4ec9ee55dae2153398da52f81ee4f9e1b8d2",
+      "size": 4886471600
+    },
+    "model-00005-of-00010.safetensors": {
+      "git_blob_sha1": "e871025420aa59fc9ec19055fd0e13fbd9e752e3",
+      "sha256": "dafb696763d31a1fda58010b73ecc05c19d395da8ec2c24aa9c41da33f2230d3",
+      "size": 4781592824
+    },
+    "model-00006-of-00010.safetensors": {
+      "git_blob_sha1": "7a4edece1f6eb676dd2cd7dad2dd0c84be33eb93",
+      "sha256": "d9a433b19fd4d6986660a616a0d6fc7d02d9e8c0ab3c9b98940217ee6bd4e053",
+      "size": 4781592816
+    },
+    "model-00007-of-00010.safetensors": {
+      "git_blob_sha1": "29321be309a0b959fd6b2c7956db918fe005126b",
+      "sha256": "5ac5c7b042491f917016c3e9635583177058f736be5fa315019b959fc3c43b63",
+      "size": 4886471600
+    },
+    "model-00008-of-00010.safetensors": {
+      "git_blob_sha1": "f3cd2a43122cccff88fe266cdd9d72fc520865e7",
+      "sha256": "3c460c5b957ab3ac81f03bb20c0348820225dd9b819fa4487ae733b1e696e573",
+      "size": 4781592824
+    },
+    "model-00009-of-00010.safetensors": {
+      "git_blob_sha1": "913756831d5ac55c57c2559b459a061da1a8e531",
+      "sha256": "304f66de1aeb55f0b4e1181885e3d15b65b485d5ce5c93b4adcdf7dd2c2d8cc5",
+      "size": 4781592816
+    },
+    "model-00010-of-00010.safetensors": {
+      "git_blob_sha1": "023f5a203c310f52d745ccb504f18bcdf4d826a1",
+      "sha256": "c4c3bcedc02f4dd7e04c8b0fe1199f4f27de7a37790d1510a8772ffe05093543",
+      "size": 3900777072
+    }
+  }
+}
