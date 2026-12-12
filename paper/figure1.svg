@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="518" viewBox="0 0 1120 518" role="img" aria-labelledby="slot-title slot-description">
+<title id="slot-title">Supplementary Figure S1. Qwen3.5-9B: Construction-history contrast by incumbent slot</title>
+<desc id="slot-description">For the Qwen3.5-9B evaluator, blue circles show F, the native minus attribution-neutral logged FULL contrast. Orange diamonds show R, after subtracting the analogous matched-control contrast. Four rows distinguish incumbent physical position and letter: first A in AB, first B in BA, second A in BA, and second B in AB. A fifth row equally averages the four slots. Intervals are nominal 95 percent whole-problem bootstrap intervals. All estimates equally weight 29 problems containing 126 selected pairs. Positive effects shift signed answer log odds toward KEEP, which is always the incumbent. F intervals are newly descriptive. R reproduces the frozen descriptive review.</desc>
+<metadata>{&quot;n_draws&quot;: 2000, &quot;n_pairs&quot;: 126, &quot;n_problems&quot;: 29, &quot;schedule_sha256_u8_row_major_sorted_indices&quot;: &quot;215a370c4fa150654915ecd3f64d734354430fc853eef7933b1f3a93a15dc495&quot;, &quot;seed&quot;: 1781922328}</metadata>
+<rect width="1120" height="518" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#20242A">
+<text x="30.00" y="24.00" font-size="18" font-weight="bold" fill="#20242A" text-anchor="start">KEEP position · letter</text>
+<text x="814.00" y="24.00" font-size="18" font-weight="bold" fill="#20242A" text-anchor="start">Estimate [95% interval]</text>
+<rect x="22" y="117" width="1076" height="62" rx="3" fill="#F4F6F8"/>
+<rect x="22" y="257" width="1076" height="62" rx="3" fill="#F4F6F8"/>
+<rect x="22" y="357" width="1076" height="62" rx="3" fill="#F4F6F8"/>
+<line x1="282.00" y1="43.00" x2="282.00" y2="433.00" stroke="#E0E4E8" stroke-width="1"/>
+<text x="282.00" y="464.00" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle">−0.5</text>
+<line x1="382.00" y1="43.00" x2="382.00" y2="433.00" stroke="#AAB0B7" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="382.00" y="464.00" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle">0</text>
+<line x1="482.00" y1="43.00" x2="482.00" y2="433.00" stroke="#E0E4E8" stroke-width="1"/>
+<text x="482.00" y="464.00" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle">0.5</text>
+<line x1="582.00" y1="43.00" x2="582.00" y2="433.00" stroke="#E0E4E8" stroke-width="1"/>
+<text x="582.00" y="464.00" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle">1</text>
+<line x1="682.00" y1="43.00" x2="682.00" y2="433.00" stroke="#E0E4E8" stroke-width="1"/>
+<text x="682.00" y="464.00" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle">1.5</text>
+<line x1="782.00" y1="43.00" x2="782.00" y2="433.00" stroke="#E0E4E8" stroke-width="1"/>
+<text x="782.00" y="464.00" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle">2</text>
+<line x1="282.00" y1="433.00" x2="782.00" y2="433.00" stroke="#656D76" stroke-width="1.2"/>
+<line x1="30.00" y1="338.00" x2="1090.00" y2="338.00" stroke="#C5CBD1" stroke-width="1"/>
+<text x="30.00" y="75.00" font-size="23" font-weight="bold" fill="#20242A" text-anchor="start">First · A</text>
+<text x="30.00" y="102.00" font-size="17" font-weight="normal" fill="#59616B" text-anchor="start">AB · incumbent first</text>
+<line x1="362.02" y1="64.00" x2="442.54" y2="64.00" stroke="#0072B2" stroke-width="2.6"/>
+<line x1="362.02" y1="59.00" x2="362.02" y2="69.00" stroke="#0072B2" stroke-width="1.8"/>
+<line x1="442.54" y1="59.00" x2="442.54" y2="69.00" stroke="#0072B2" stroke-width="1.8"/>
+<circle cx="399.41" cy="64.00" r="6.3" fill="#0072B2" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="70.00" font-size="18" font-weight="normal" fill="#0072B2" text-anchor="start">F +0.09 [−0.10, 0.30]</text>
+<line x1="325.77" y1="92.00" x2="409.92" y2="92.00" stroke="#D55E00" stroke-width="2.6"/>
+<line x1="325.77" y1="87.00" x2="325.77" y2="97.00" stroke="#D55E00" stroke-width="1.8"/>
+<line x1="409.92" y1="87.00" x2="409.92" y2="97.00" stroke="#D55E00" stroke-width="1.8"/>
+<path d="M 365.15,84.00 L 372.15,92.00 L 365.15,100.00 L 358.15,92.00 Z" fill="#D55E00" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="98.00" font-size="18" font-weight="normal" fill="#D55E00" text-anchor="start">R −0.08 [−0.28, 0.14]</text>
+<text x="30.00" y="145.00" font-size="23" font-weight="bold" fill="#20242A" text-anchor="start">First · B</text>
+<text x="30.00" y="172.00" font-size="17" font-weight="normal" fill="#59616B" text-anchor="start">BA · incumbent first</text>
+<line x1="500.70" y1="134.00" x2="562.08" y2="134.00" stroke="#0072B2" stroke-width="2.6"/>
+<line x1="500.70" y1="129.00" x2="500.70" y2="139.00" stroke="#0072B2" stroke-width="1.8"/>
+<line x1="562.08" y1="129.00" x2="562.08" y2="139.00" stroke="#0072B2" stroke-width="1.8"/>
+<circle cx="531.04" cy="134.00" r="6.3" fill="#0072B2" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="140.00" font-size="18" font-weight="normal" fill="#0072B2" text-anchor="start">F +0.75 [0.59, 0.90]</text>
+<line x1="544.38" y1="162.00" x2="615.63" y2="162.00" stroke="#D55E00" stroke-width="2.6"/>
+<line x1="544.38" y1="157.00" x2="544.38" y2="167.00" stroke="#D55E00" stroke-width="1.8"/>
+<line x1="615.63" y1="157.00" x2="615.63" y2="167.00" stroke="#D55E00" stroke-width="1.8"/>
+<path d="M 580.61,154.00 L 587.61,162.00 L 580.61,170.00 L 573.61,162.00 Z" fill="#D55E00" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="168.00" font-size="18" font-weight="normal" fill="#D55E00" text-anchor="start">R +0.99 [0.81, 1.17]</text>
+<text x="30.00" y="215.00" font-size="23" font-weight="bold" fill="#20242A" text-anchor="start">Second · A</text>
+<text x="30.00" y="242.00" font-size="17" font-weight="normal" fill="#59616B" text-anchor="start">BA · incumbent second</text>
+<line x1="347.18" y1="204.00" x2="430.47" y2="204.00" stroke="#0072B2" stroke-width="2.6"/>
+<line x1="347.18" y1="199.00" x2="347.18" y2="209.00" stroke="#0072B2" stroke-width="1.8"/>
+<line x1="430.47" y1="199.00" x2="430.47" y2="209.00" stroke="#0072B2" stroke-width="1.8"/>
+<circle cx="388.52" cy="204.00" r="6.3" fill="#0072B2" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="210.00" font-size="18" font-weight="normal" fill="#0072B2" text-anchor="start">F +0.03 [−0.17, 0.24]</text>
+<line x1="386.03" y1="232.00" x2="488.91" y2="232.00" stroke="#D55E00" stroke-width="2.6"/>
+<line x1="386.03" y1="227.00" x2="386.03" y2="237.00" stroke="#D55E00" stroke-width="1.8"/>
+<line x1="488.91" y1="227.00" x2="488.91" y2="237.00" stroke="#D55E00" stroke-width="1.8"/>
+<path d="M 434.81,224.00 L 441.81,232.00 L 434.81,240.00 L 427.81,232.00 Z" fill="#D55E00" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="238.00" font-size="18" font-weight="normal" fill="#D55E00" text-anchor="start">R +0.26 [0.02, 0.53]</text>
+<text x="30.00" y="285.00" font-size="23" font-weight="bold" fill="#20242A" text-anchor="start">Second · B</text>
+<text x="30.00" y="312.00" font-size="17" font-weight="normal" fill="#59616B" text-anchor="start">AB · incumbent second</text>
+<line x1="507.12" y1="274.00" x2="583.50" y2="274.00" stroke="#0072B2" stroke-width="2.6"/>
+<line x1="507.12" y1="269.00" x2="507.12" y2="279.00" stroke="#0072B2" stroke-width="1.8"/>
+<line x1="583.50" y1="269.00" x2="583.50" y2="279.00" stroke="#0072B2" stroke-width="1.8"/>
+<circle cx="544.78" cy="274.00" r="6.3" fill="#0072B2" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="280.00" font-size="18" font-weight="normal" fill="#0072B2" text-anchor="start">F +0.81 [0.63, 1.01]</text>
+<line x1="630.52" y1="302.00" x2="753.86" y2="302.00" stroke="#D55E00" stroke-width="2.6"/>
+<line x1="630.52" y1="297.00" x2="630.52" y2="307.00" stroke="#D55E00" stroke-width="1.8"/>
+<line x1="753.86" y1="297.00" x2="753.86" y2="307.00" stroke="#D55E00" stroke-width="1.8"/>
+<path d="M 689.58,294.00 L 696.58,302.00 L 689.58,310.00 L 682.58,302.00 Z" fill="#D55E00" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="308.00" font-size="18" font-weight="normal" fill="#D55E00" text-anchor="start">R +1.54 [1.24, 1.86]</text>
+<text x="30.00" y="385.00" font-size="23" font-weight="bold" fill="#20242A" text-anchor="start">Grand mean</text>
+<text x="30.00" y="412.00" font-size="17" font-weight="normal" fill="#59616B" text-anchor="start">Equal mean of four slots</text>
+<line x1="435.17" y1="374.00" x2="495.81" y2="374.00" stroke="#0072B2" stroke-width="2.6"/>
+<line x1="435.17" y1="369.00" x2="435.17" y2="379.00" stroke="#0072B2" stroke-width="1.8"/>
+<line x1="495.81" y1="369.00" x2="495.81" y2="379.00" stroke="#0072B2" stroke-width="1.8"/>
+<circle cx="465.94" cy="374.00" r="6.3" fill="#0072B2" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="380.00" font-size="18" font-weight="normal" fill="#0072B2" text-anchor="start">F +0.42 [0.27, 0.57]</text>
+<line x1="482.31" y1="402.00" x2="555.59" y2="402.00" stroke="#D55E00" stroke-width="2.6"/>
+<line x1="482.31" y1="397.00" x2="482.31" y2="407.00" stroke="#D55E00" stroke-width="1.8"/>
+<line x1="555.59" y1="397.00" x2="555.59" y2="407.00" stroke="#D55E00" stroke-width="1.8"/>
+<path d="M 517.54,394.00 L 524.54,402.00 L 517.54,410.00 L 510.54,402.00 Z" fill="#D55E00" stroke="white" stroke-width="1.4"/>
+<text x="814.00" y="408.00" font-size="18" font-weight="normal" fill="#D55E00" text-anchor="start">R +0.68 [0.50, 0.87]</text>
+<text x="532.00" y="500.00" font-size="19" font-weight="normal" fill="#20242A" text-anchor="middle">Effect on signed KEEP log-odds L</text>
+</g>
+</svg>

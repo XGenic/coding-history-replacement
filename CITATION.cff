@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the preferred-citation below."
+title: "Coding-history effects on Qwen’s replacement scores depend on answer letters and program order"
+authors:
+  - family-names: Gurskiy
+    given-names: Denis
+version: 1.0.0
+date-released: "2026-12-12"
+url: "https://github.com/XGenic/coding-history-replacement"
+repository-code: "https://github.com/XGenic/coding-history-replacement"
+abstract: >-
+  Preprint and reproducibility artifacts for a fixed-program replacement study
+  in Qwen3.5-9B, with 29 selected problems and 126 comparisons. History effects
+  depend on answer letters and program order; relative answer-label scores and
+  recorded choices are distinct measurements. The research was self-funded.
+keywords:
+  - language-model evaluation
+  - coding history
+  - answer-label sensitivity
+  - reproducibility
+preferred-citation:
+  type: unpublished
+  title: "Coding-history effects on Qwen’s replacement scores depend on answer letters and program order"
+  authors:
+    - family-names: Gurskiy
+      given-names: Denis
+  year: 2026
+  date-published: "2026-12-12"
+  version: 1.0.0
+  url: "https://github.com/XGenic/coding-history-replacement/releases/download/v1.0.0/paper.pdf"
+  notes: "Preprint. Self-funded."

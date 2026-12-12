@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="422" viewBox="0 0 1120 422" role="img" aria-labelledby="profile-title profile-description">
+  <title id="profile-title">Figure 1. Qwen held-out interaction by order and descriptive evidence-margin profile</title>
+  <desc id="profile-description">Panel A shows the problem-weighted history-by-presentation interaction I overall and with the incumbent first/A or second/B in canonical AB. Whiskers are the frozen nominal 95 percent whole-problem bootstrap intervals for 29 problems and 126 pairs. Panel B shows post hoc unweighted pair means in six unequal, categorical buckets of alternative minus incumbent passed-test count. Blue squares are native FULL signed KEEP log-odds, green circles neutral FULL, and orange diamonds I. FULL averages four slots; I averages two canonical-AB orders. Points are not joined; buckets do not define a causal slope, and test counts do not share a difficulty scale across problems. The tied bucket is shaded; the horizontal zero line means equal conditional-label support for FULL L and zero history-by-presentation interaction for I. N is the number of pairs and P the number of overlapping problems in each bin. ≤−3: N=8, P=8. −2…−1: N=21, P=21. 0 (tie): N=21, P=21. +1…+2: N=25, P=15. +3…+8: N=30, P=17. ≥+9: N=21, P=14.</desc>
+  <rect width="1120" height="422" fill="white" />
+  <g font-family="Arial, Helvetica, sans-serif" fill="#20242A">
+    <text x="24.00" y="28.00" font-size="22" font-weight="bold" fill="#20242A" text-anchor="start">A  History × presentation</text>
+    <text x="24.00" y="54.00" font-size="17" font-weight="normal" fill="#59616B" text-anchor="start">Canonical AB · problem-weighted I</text>
+    <text x="500.00" y="28.00" font-size="22" font-weight="bold" fill="#20242A" text-anchor="start">B  Evidence-margin profile</text>
+    <text x="500.00" y="54.00" font-size="17" font-weight="normal" fill="#59616B" text-anchor="start">Post hoc pair means · categorical bins</text>
+    <rect x="16" y="82" width="450" height="56" rx="3" fill="#F1F4F7" />
+    <line x1="240.00" y1="86.00" x2="240.00" y2="273.00" stroke="#DCE1E5" stroke-width="1" />
+    <text x="240.00" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">−0.5</text>
+    <line x1="293.00" y1="86.00" x2="293.00" y2="273.00" stroke="#737D87" stroke-width="1.5" />
+    <text x="293.00" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">0</text>
+    <line x1="346.00" y1="86.00" x2="346.00" y2="273.00" stroke="#DCE1E5" stroke-width="1" />
+    <text x="346.00" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">0.5</text>
+    <line x1="399.00" y1="86.00" x2="399.00" y2="273.00" stroke="#DCE1E5" stroke-width="1" />
+    <text x="399.00" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">1</text>
+    <line x1="452.00" y1="86.00" x2="452.00" y2="273.00" stroke="#DCE1E5" stroke-width="1" />
+    <text x="452.00" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">1.5</text>
+    <line x1="240.00" y1="273.00" x2="452.00" y2="273.00" stroke="#66717C" stroke-width="1" />
+    <text x="24.00" y="103.00" font-size="19" font-weight="bold" fill="#20242A" text-anchor="start">Overall</text>
+    <text x="24.00" y="125.00" font-size="15.5" font-weight="normal" fill="#59616B" text-anchor="start">+0.310 [+0.132, +0.490]</text>
+    <line x1="306.97" y1="108.00" x2="344.93" y2="108.00" stroke="#253B51" stroke-width="2.4" />
+    <line x1="306.97" y1="103.50" x2="306.97" y2="112.50" stroke="#253B51" stroke-width="1.5" />
+    <line x1="344.93" y1="103.50" x2="344.93" y2="112.50" stroke="#253B51" stroke-width="1.5" />
+    <circle cx="325.88" cy="108" r="6" fill="#253B51" stroke="white" stroke-width="1.2" />
+    <text x="24.00" y="171.00" font-size="19" font-weight="normal" fill="#20242A" text-anchor="start">Incumbent first/A</text>
+    <text x="24.00" y="193.00" font-size="15.5" font-weight="normal" fill="#59616B" text-anchor="start">−0.236 [−0.415, −0.054]</text>
+    <line x1="248.98" y1="176.00" x2="287.31" y2="176.00" stroke="#253B51" stroke-width="2.4" />
+    <line x1="248.98" y1="171.50" x2="248.98" y2="180.50" stroke="#253B51" stroke-width="1.5" />
+    <line x1="287.31" y1="171.50" x2="287.31" y2="180.50" stroke="#253B51" stroke-width="1.5" />
+    <circle cx="268.01" cy="176" r="5.2" fill="#253B51" stroke="white" stroke-width="1.2" />
+    <text x="24.00" y="239.00" font-size="19" font-weight="normal" fill="#20242A" text-anchor="start">Incumbent second/B</text>
+    <text x="24.00" y="261.00" font-size="15.5" font-weight="normal" fill="#59616B" text-anchor="start">+0.856 [+0.642, +1.088]</text>
+    <line x1="361.03" y1="244.00" x2="408.34" y2="244.00" stroke="#253B51" stroke-width="2.4" />
+    <line x1="361.03" y1="239.50" x2="361.03" y2="248.50" stroke="#253B51" stroke-width="1.5" />
+    <line x1="408.34" y1="239.50" x2="408.34" y2="248.50" stroke="#253B51" stroke-width="1.5" />
+    <circle cx="383.75" cy="244" r="5.2" fill="#253B51" stroke="white" stroke-width="1.2" />
+    <text x="346.00" y="337.00" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle">Interaction I (log-odds)</text>
+    <rect x="751.00" y="86" width="86.50" height="187" fill="#FFF3D6" />
+    <line x1="578.00" y1="273.00" x2="1097.00" y2="273.00" stroke="#DCE1E5" stroke-width="1" />
+    <text x="566.00" y="279.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="end">−4</text>
+    <line x1="578.00" y1="226.25" x2="1097.00" y2="226.25" stroke="#DCE1E5" stroke-width="1" />
+    <text x="566.00" y="232.25" font-size="17" font-weight="normal" fill="#20242A" text-anchor="end">−2</text>
+    <line x1="578.00" y1="179.50" x2="1097.00" y2="179.50" stroke="#59636D" stroke-width="1.8" />
+    <text x="566.00" y="185.50" font-size="17" font-weight="normal" fill="#20242A" text-anchor="end">0</text>
+    <line x1="578.00" y1="132.75" x2="1097.00" y2="132.75" stroke="#DCE1E5" stroke-width="1" />
+    <text x="566.00" y="138.75" font-size="17" font-weight="normal" fill="#20242A" text-anchor="end">2</text>
+    <line x1="578.00" y1="86.00" x2="1097.00" y2="86.00" stroke="#DCE1E5" stroke-width="1" />
+    <text x="566.00" y="92.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="end">4</text>
+    <text x="516.00" y="179.50" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle" transform="rotate(-90 516 179.5)">Signed log-odds</text>
+    <line x1="578.00" y1="273.00" x2="1097.00" y2="273.00" stroke="#66717C" stroke-width="1" />
+    <rect x="602.95" y="85.08" width="10.6" height="10.6" fill="#0072B2" stroke="white" stroke-width="1.2" />
+    <circle cx="621.25" cy="115.02" r="5.7" fill="#00866A" stroke="white" stroke-width="1.2" />
+    <path d="M 634.25,151.89 L 640.45,158.89 L 634.25,165.89 L 628.05,158.89 Z" fill="#C65A00" stroke="white" stroke-width="1.2" />
+    <text x="621.25" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">≤−3</text>
+    <text x="621.25" y="324.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">N=8</text>
+    <text x="621.25" y="345.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">P=8</text>
+    <rect x="689.45" y="116.55" width="10.6" height="10.6" fill="#0072B2" stroke="white" stroke-width="1.2" />
+    <circle cx="707.75" cy="140.87" r="5.7" fill="#00866A" stroke="white" stroke-width="1.2" />
+    <path d="M 720.75,161.92 L 726.95,168.92 L 720.75,175.92 L 714.55,168.92 Z" fill="#C65A00" stroke="white" stroke-width="1.2" />
+    <text x="707.75" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">−2…−1</text>
+    <text x="707.75" y="324.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">N=21</text>
+    <text x="707.75" y="345.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">P=21</text>
+    <rect x="775.95" y="163.82" width="10.6" height="10.6" fill="#0072B2" stroke="white" stroke-width="1.2" />
+    <circle cx="794.25" cy="174.49" r="5.7" fill="#00866A" stroke="white" stroke-width="1.2" />
+    <path d="M 807.25,170.93 L 813.45,177.93 L 807.25,184.93 L 801.05,177.93 Z" fill="#C65A00" stroke="white" stroke-width="1.2" />
+    <text x="794.25" y="299.00" font-size="17" font-weight="bold" fill="#20242A" text-anchor="middle">0 (tie)</text>
+    <text x="794.25" y="324.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">N=21</text>
+    <text x="794.25" y="345.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">P=21</text>
+    <rect x="862.45" y="183.10" width="10.6" height="10.6" fill="#0072B2" stroke="white" stroke-width="1.2" />
+    <circle cx="880.75" cy="204.76" r="5.7" fill="#00866A" stroke="white" stroke-width="1.2" />
+    <path d="M 893.75,155.38 L 899.95,162.38 L 893.75,169.38 L 887.55,162.38 Z" fill="#C65A00" stroke="white" stroke-width="1.2" />
+    <text x="880.75" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">+1…+2</text>
+    <text x="880.75" y="324.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">N=25</text>
+    <text x="880.75" y="345.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">P=15</text>
+    <rect x="948.95" y="192.30" width="10.6" height="10.6" fill="#0072B2" stroke="white" stroke-width="1.2" />
+    <circle cx="967.25" cy="203.96" r="5.7" fill="#00866A" stroke="white" stroke-width="1.2" />
+    <path d="M 980.25,168.03 L 986.45,175.03 L 980.25,182.03 L 974.05,175.03 Z" fill="#C65A00" stroke="white" stroke-width="1.2" />
+    <text x="967.25" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">+3…+8</text>
+    <text x="967.25" y="324.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">N=30</text>
+    <text x="967.25" y="345.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">P=17</text>
+    <rect x="1035.45" y="244.74" width="10.6" height="10.6" fill="#0072B2" stroke="white" stroke-width="1.2" />
+    <circle cx="1053.75" cy="246.25" r="5.7" fill="#00866A" stroke="white" stroke-width="1.2" />
+    <path d="M 1066.75,174.04 L 1072.95,181.04 L 1066.75,188.04 L 1060.55,181.04 Z" fill="#C65A00" stroke="white" stroke-width="1.2" />
+    <text x="1053.75" y="299.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="middle">≥+9</text>
+    <text x="1053.75" y="324.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">N=21</text>
+    <text x="1053.75" y="345.00" font-size="16" font-weight="normal" fill="#59616B" text-anchor="middle">P=14</text>
+    <text x="837.50" y="374.00" font-size="18" font-weight="normal" fill="#20242A" text-anchor="middle">Observed G = alternative − incumbent tests passed</text>
+    <rect x="584.70" y="398.70" width="10.6" height="10.6" fill="#0072B2" stroke="white" stroke-width="1.2" />
+    <text x="603.00" y="410.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="start">Native FULL L</text>
+    <circle cx="786.00" cy="404.00" r="5.7" fill="#00866A" stroke="white" stroke-width="1.2" />
+    <text x="799.00" y="410.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="start">Neutral FULL L</text>
+    <path d="M 1005.00,397.00 L 1011.20,404.00 L 1005.00,411.00 L 998.80,404.00 Z" fill="#C65A00" stroke="white" stroke-width="1.2" />
+    <text x="1018.00" y="410.00" font-size="17" font-weight="normal" fill="#20242A" text-anchor="start">I (AB)</text>
+  </g>
+</svg>
