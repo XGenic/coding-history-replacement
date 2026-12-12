@@ -14,7 +14,7 @@ Score units are signed log-odds. Behavioral estimates are **native-minus-neutral
 | Qwen held-out interaction and order difference: ordered tests **I → D** | **59 construction attempts → 35 partially correct incumbents → 29 bracketed problems / 126 pairs**; 1,008/1,008 new cells | **I = +0.310 [+0.132, +0.490]**; **D = +1.092 [+0.905, +1.274]** | Directional gates pass; practical I magnitude against ±0.20 remains inconclusive. Not pooled with exploration. |
 | Qwen length-matched control: primary **canonical-AB R** | Same 29/126; 504 new matched cells plus earlier comparators | **R = +0.727 [+0.511, +0.955]** | CI exceeds +0.20 for this filler; matching does not isolate length, content or ownership. |
 | Qwen letter-swapped control: primary **H<sub>BA</sub>**; descriptive grand R | Same 29/126; 2,016/2,016 factorial cells | **H<sub>BA</sub> = −0.729 [−1.009, −0.423]**; grand **R = +0.678 [+0.502, +0.868]** | Opposes canonical H<sub>AB</sub> = +1.622. Layout and session remain linked. |
-| [Qwen full-history presentation contrast](figure1.csv): descriptive grand F; Figure S1 | Same 29/126; both layouts and orders | **Grand F = +0.420 [+0.266, +0.569]** | Reconstructed from the letter-control cells and the same 2,000 problem resamples; distinct from I and R. |
+| Qwen full-history presentation contrast: descriptive grand F; Figure S1 | Same 29/126; both layouts and orders | **Grand F = +0.420 [+0.266, +0.569]** | Reconstructed from the letter-control cells and the same 2,000 problem resamples; distinct from I and R. |
 | Ministral 3 8B full-history scores: primary grand F | Qwen-built 29/126; 1,008/1,008 new FULL cells | **Grand F = −0.715 [−0.879, −0.539]** | Negative conditional-label contrast, not established choice reversal. No final-code or matched arms. |
 | Qwen boundary behavior: descriptive | 24 problems / 46 pairs; 368/368 draws, 184 per presentation | Recorded KEEP **+9.9 [+0.5, +19.4] pp**; NO_ANSWER **4/184, 3/184**; unresolved-choice **point bounds [+7.3, +11.6] pp** | Recorded KEEP increased; latent-choice lower-bound CI **[−3.5, +18.1] pp** includes zero. |
 | Ministral boundary behavior: behavioral primary | Same 24/46; 368/368 draws, 184 per presentation | Recorded KEEP **−17.3 [−25.1, −10.2] pp**; NO_ANSWER **179/184, 117/184**; **point bounds [−86.3, +81.0] pp** | Recorded-KEEP gate passes; SWITCH also falls. NO_ANSWER is unresolved behavior. |
@@ -39,11 +39,11 @@ G is the alternative's passed-test count minus the incumbent's count on that pro
 | +3 to +8 | 30 | 17 | −0.77417 | −1.04630 | +0.19112 |
 | ≥+9 | 21 | 14 | −3.01762 | −2.85570 | −0.06588 |
 
-Full-precision values are in [decision-profile.csv](decision-profile.csv). FULL scores broadly favor the better-performing program, though neutral FULL is not strictly monotone. Problem-weighted |I| is about 29% of the arms' mean tie-to-+1/+2 decrease (1.060 log-odds): a cross-weighting scale comparison, not a causal test-count slope.
+Full-precision values are written to `out/decision-profile.csv` by `reproduce.py` in `reanalysis.zip`. FULL scores broadly favor the better-performing program, though neutral FULL is not strictly monotone. Problem-weighted |I| is about 29% of the arms' mean tie-to-+1/+2 decrease (1.060 log-odds): a cross-weighting scale comparison, not a causal test-count slope.
 
 ![Supplementary Qwen FULL and matched-residual contrasts by incumbent position and letter](figure1.svg)
 
-**Supplementary Figure S1. Qwen presentation contrasts, 29 problems and 126 pairs.** Blue circles: F; orange diamonds: R = F − M. Slots identify incumbent position/letter and layout; Grand averages all four. Points weight pairs equally within problems and problems equally. Whiskers use 2,000 joint whole-problem percentile-bootstrap draws from the frozen letter-control schedule. Intervals are descriptive; positive values shift conditional-label support toward KEEP. Data: [figure1.csv](figure1.csv).
+**Supplementary Figure S1. Qwen presentation contrasts, 29 problems and 126 pairs.** Blue circles: F; orange diamonds: R = F − M. Slots identify incumbent position/letter and layout; Grand averages all four. Points weight pairs equally within problems and problems equally. Whiskers use 2,000 joint whole-problem percentile-bootstrap draws from the frozen letter-control schedule. Intervals are descriptive; positive values shift conditional-label support toward KEEP. Data are written to `out/figure1.csv` by `reproduce.py` in `reanalysis.zip`.
 
 ## Scoring software and arithmetic
 

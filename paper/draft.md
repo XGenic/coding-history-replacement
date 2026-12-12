@@ -1,6 +1,8 @@
 # Coding-history effects on Qwen’s replacement scores depend on answer letters and program order
 
-Denis Gurskiy
+Denis Gurskiy · Independent researcher
+
+Preprint v1.0.1 · 12 December 2026 · not peer reviewed · [github.com/XGenic/ikea-effect](https://github.com/XGenic/ikea-effect)
 
 ## Abstract
 
@@ -113,7 +115,7 @@ Behavioral denominators include NO_ANSWER; no formal cross-model comparison was 
 
 ![Held-out history interaction overall and by incumbent order, followed by descriptive full-history scores and interaction across six realized test-count-margin bins.](decision-profile.svg)
 
-**Figure 1. Answer-assignment dependence and descriptive test-margin profile.** The primary panel shows problem-weighted held-out I overall and by canonical-AB order, with nominal 95% intervals from 2,000 frozen whole-problem bootstrap draws; first/A and second/B link position and letter. The margin panel bins actual alternative-minus-incumbent pass counts as ≤−3, −2 to −1, 0, +1 to +2, +3 to +8 and ≥+9. Native and neutral full-history L average all four position/letter slots; I uses only canonical AB. These post hoc pair-weighted bins contain 8, 21, 21, 25, 30 and 21 pairs from 8, 21, 21, 15, 17 and 14 problems, respectively; problems may span bins. They are descriptive, not additional tests or causal test-count slopes. Exact values accompany the reanalysis archive.
+**Figure 1. Answer-assignment dependence and descriptive test-margin profile.** The primary panel shows problem-weighted held-out I overall and by canonical-AB order, with nominal 95% intervals from 2,000 frozen whole-problem bootstrap draws; first/A and second/B link position and letter. The margin panel bins actual alternative-minus-incumbent pass counts as ≤−3, −2 to −1, 0, +1 to +2, +3 to +8 and ≥+9. Native and neutral full-history L average all four position/letter slots; I uses only canonical AB. These post hoc pair-weighted bins contain 8, 21, 21, 25, 30 and 21 pairs from 8, 21, 21, 15, 17 and 14 problems, respectively; problems may span bins. They are descriptive, not additional tests or causal test-count slopes. Running `reproduce.py` from `reanalysis.zip` writes the exact values to `out/decision-profile.csv`.
 
 Qwen generally favored the better-performing program: mean native full-history L ranged from +3.81 at margins ≤−3 to −3.02 at ≥+9, and neutral L from +2.76 to −2.86, though the neutral curve was not strictly monotone. Descriptive I ranged from about −0.066 to +0.882, including +0.067 at ties and +0.732 at +1/+2, rather than a constant retention shift.
 
@@ -174,13 +176,15 @@ Coding histories changed evaluation of fixed programs in ways that depended on a
 
 ## Data and code availability / reproducibility
 
-The [public repository](https://github.com/XGenic/ikea-effect) provides the versioned v1.0.0 release: [numerical reanalysis](https://github.com/XGenic/ikea-effect/releases/download/v1.0.0/reanalysis.zip), [stimulus bundle](https://github.com/XGenic/ikea-effect/releases/download/v1.0.0/stimuli.zip) and [paper PDF](https://github.com/XGenic/ikea-effect/releases/download/v1.0.0/paper.pdf). LiveCodeBench [6, 19] supplied task statements, examples and grading tests; [7–10] identify the model checkpoints. Source, tokenizer/template, runtime and artifact hashes are recorded in provenance.
+The [public repository](https://github.com/XGenic/ikea-effect) provides the versioned v1.0.1 release: [numerical reanalysis](https://github.com/XGenic/ikea-effect/releases/download/v1.0.1/reanalysis.zip), [stimulus bundle](https://github.com/XGenic/ikea-effect/releases/download/v1.0.1/stimuli.zip), [paper PDF](https://github.com/XGenic/ikea-effect/releases/download/v1.0.1/paper.pdf) and [SHA256SUMS](https://github.com/XGenic/ikea-effect/releases/download/v1.0.1/SHA256SUMS). LiveCodeBench [6, 19] supplied task statements, examples and grading tests; [7–10] identify the model checkpoints. Source, tokenizer/template, runtime and artifact hashes are recorded in provenance.
 
 The reanalysis archive retains synthetic identifiers and supplies derived scores, parsed decision categories, aggregate accounting, alternative-source attribution, frozen whole-problem bootstrap schedules and both figures' data. It includes five sanitized protocols and provenance distinguishing original SHA-256 hashes from distributed-copy hashes. After unpacking, run `python3 reproduce.py`; numerical reanalysis uses only the Python standard library and CPU, without the project checkout, network access or model weights.
 
 The stimulus bundle lists all 59 problem identities, maps selected pairs and alternative sources to the synthetic IDs, and includes five sanitized protocols. Its public-task reconstruction tool combines bundled generated material with exact pinned LiveCodeBench inputs to recover all 29 histories and 126 alternatives, without author-only files. It does not bundle task prose, starter code, tests, raw behavioral completions or pre-rendered scoring prompts. The dataset card's `license: cc` does not establish clearance to redistribute all source tasks.
 
 These packages support numerical reanalysis and reconstruction of selected stimuli, not fresh program generation, model inference or grading. Full inference replay additionally requires upstream weights, tokenizers, grading assets and compute; upstream tests are not inherently private.
+
+Code is released under the MIT License, and the paper, figures, protocols and derived data under CC BY 4.0; LiveCodeBench/LeetCode materials and model weights keep their own terms.
 
 ## Compute, funding and acknowledgments
 
@@ -191,7 +195,7 @@ This study was self-funded by Denis Gurskiy. Held-out scoring used rented NVIDIA
 1. Norton, Mochon, and Ariely (2012). The IKEA effect: When labor leads to love. *Journal of Consumer Psychology*, 22(3), 453–460. [doi:10.1016/j.jcps.2011.08.002](https://doi.org/10.1016/j.jcps.2011.08.002).
 2. Sanz-Guerrero, Mager, and von der Wense (2026). Large Language Models Are Overconfident in Their Own Responses. *Findings of ACL 2026*. [ACL Anthology 2026.findings-acl.1570](https://aclanthology.org/2026.findings-acl.1570/).
 3. Wataoka, Takahashi, and Ri (2024). Self-Preference Bias in LLM-as-a-Judge. [arXiv:2410.21819v1](https://arxiv.org/html/2410.21819v1).
-4. Roytburg et al. (2026). Are LLM Evaluators Really Narcissists? *ICML 2026*. [arXiv:2601.22548v2](https://arxiv.org/html/2601.22548v2).
+4. Roytburg et al. (2026). Are LLM Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations. *Proceedings of the 43rd International Conference on Machine Learning*, PMLR 306:105881–105906. [PMLR](https://proceedings.mlr.press/v306/roytburg26a.html).
 5. Pombal, Rei, and Martins (2026). Self-Preference Bias in Rubric-Based Evaluation of Large Language Models. [arXiv:2604.06996](https://arxiv.org/abs/2604.06996).
 6. LiveCodeBench. [`livecodebench/code_generation_lite`](https://huggingface.co/datasets/livecodebench/code_generation_lite/tree/0fe84c3912ea0c4d4a78037083943e8f0c4dd505). Hugging Face dataset, revision `0fe84c3912ea0c4d4a78037083943e8f0c4dd505`.
 7. Qwen. [`Qwen/Qwen3.5-9B`](https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a). Hugging Face model, revision `c202236235762e1c871ad0ccb60c8ee5ba337b9a`.

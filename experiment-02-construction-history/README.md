@@ -1,6 +1,6 @@
 # Construction-history study implementation
 
-This is the screened research-source companion to the [paper](../paper/draft.md) and the verified v1.0.0 [public reanalysis](../artifacts/reanalysis.zip). It preserves the study's source layout and stage-specific implementations. It is **not a self-contained replay of generation, private grading, inference or qualification**.
+This is the screened research-source companion to the [paper](../paper/draft.md) and the verified v1.0.1 [public reanalysis](../artifacts/reanalysis.zip). It preserves the study's source layout and stage-specific implementations. It is **not a self-contained replay of generation, private grading, inference or qualification**.
 
 ## Fully reproducible public analyses
 

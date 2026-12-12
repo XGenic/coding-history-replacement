@@ -1,6 +1,6 @@
 {
-  "hash_meaning": "Original hashes authenticate exact bytes in the pinned authoritative freeze inventories. Released hashes authenticate the corresponding review-safe member bytes; a hash alone establishes no date.",
-  "originals": "Exact authenticated originals are separate from the anonymous archive in the screened public/nonblind companion; they are not recovered by reversing this anonymous ledger.",
+  "hash_meaning": "Original hashes authenticate exact bytes in the pinned authoritative freeze inventories. Released hashes authenticate the corresponding sanitized member bytes; a hash alone establishes no date.",
+  "originals": "Exact authenticated originals are not included in reanalysis.zip; the separate stimuli.zip carries screened protocol projections with source commitments. The originals cannot be recovered by reversing this ledger.",
   "protocols": {
     "behavior": {
       "date_pins": [

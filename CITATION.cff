@@ -4,8 +4,9 @@ title: "Coding-history effects on Qwen’s replacement scores depend on answer l
 authors:
   - family-names: Gurskiy
     given-names: Denis
-version: 1.0.0
+version: 1.0.1
 date-released: "2026-12-12"
+license: [MIT, CC-BY-4.0]
 url: "https://github.com/XGenic/ikea-effect"
 repository-code: "https://github.com/XGenic/ikea-effect"
 abstract: >-
@@ -26,6 +27,6 @@ preferred-citation:
       given-names: Denis
   year: 2026
   date-published: "2026-12-12"
-  version: 1.0.0
-  url: "https://github.com/XGenic/ikea-effect/releases/download/v1.0.0/paper.pdf"
-  notes: "Preprint. Self-funded."
+  version: 1.0.1
+  url: "https://github.com/XGenic/ikea-effect/releases/download/v1.0.1/paper.pdf"
+  notes: "Preprint v1.0.1. Not peer reviewed. Self-funded."

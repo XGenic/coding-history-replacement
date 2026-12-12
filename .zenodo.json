@@ -3,13 +3,14 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-12",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "license": "cc-by-4.0",
   "creators": [
     {
       "name": "Gurskiy, Denis"
     }
   ],
-  "description": "<p>Preprint by Denis Gurskiy. Self-funded research on fixed-program replacement judgments in Qwen3.5-9B, using 29 selected programming problems and 126 incumbent–alternative comparisons. History effects depend on answer letters and program order. Relative answer-label scores are not generated-choice rates; the study does not establish general self-valuation, experienced effort, ownership, a construction-specific IKEA effect, or a behavioral reversal.</p><p>The versioned GitHub publication contains the paper and two separate artifacts. reanalysis.zip recomputes analyses from derived measurements using the Python standard library. stimuli.zip reconstructs all 29 complete studied histories and all 126 exact selected alternatives after authorized reacquisition of pinned LiveCodeBench inputs, without author-only files. Neither archive reruns model inference or grading; the stimuli tool does not reconstruct rendered scoring contexts, prompt-token arrays or behavioral completions.</p><p>This metadata grants no public reuse license for the author's paper or software. Third-party dataset, problem, code and test material remains subject to its own rights and access terms. Upstream downloads and reconstructed task-bearing outputs require separate authorization for redistribution.</p>",
+  "description": "<p>Preprint v1.0.1 by Denis Gurskiy, independent researcher. Not peer reviewed; self-funded research on fixed-program replacement judgments in Qwen3.5-9B, using 29 selected programming problems and 126 incumbent–alternative comparisons. History effects depend on answer letters and program order. Relative answer-label scores are not generated-choice rates; the study does not establish general self-valuation, experienced effort, ownership, a construction-specific IKEA effect, or a behavioral reversal.</p><p>The versioned GitHub publication contains the paper and two separate artifacts. reanalysis.zip recomputes analyses from derived measurements using the Python standard library. stimuli.zip reconstructs all 29 complete studied histories and all 126 exact selected alternatives after authorized reacquisition of pinned LiveCodeBench inputs, without author-only files. Neither archive reruns model inference or grading; the stimuli tool does not reconstruct rendered scoring contexts, prompt-token arrays or behavioral completions.</p><p>Code is released under the MIT License, and the paper, figures, protocols and derived data under CC BY 4.0; LiveCodeBench/LeetCode materials and model weights keep their own terms. Use of model outputs remains subject to the Qwen3.5-9B and Ministral 3 8B licences (both Apache-2.0). Upstream downloads and reconstructed task-bearing outputs require separate authorization for redistribution.</p>",
   "keywords": [
     "language-model evaluation",
     "coding history",
@@ -18,7 +19,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/XGenic/ikea-effect/releases/tag/v1.0.0",
+      "identifier": "https://github.com/XGenic/ikea-effect/releases/tag/v1.0.1",
       "relation": "isIdenticalTo",
       "scheme": "url"
     },
@@ -28,5 +29,5 @@
       "scheme": "url"
     }
   ],
-  "notes": "Self-funded. No license choice or deposition authorization is supplied by this metadata; any required repository/deposit license decision must be made by the author before deposition."
+  "notes": "Self-funded. Preprint v1.0.1, not peer reviewed. Paper and authored non-code materials: CC BY 4.0; code: MIT. Third-party materials retain their own terms; see LICENSE and LICENSE-DATA.md."
 }
