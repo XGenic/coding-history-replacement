@@ -175,20 +175,4 @@ Third-party materials remain subject to their own rights and access terms, inclu
 
 Denis Gurskiy. *Coding-history effects on Qwen’s replacement scores depend on answer letters and program order*. Preprint v1.0.1, 12 December 2026. https://github.com/XGenic/ikea-effect
 
-```bibtex
-@misc{gurskiy2026codinghistory,
-  author = {Gurskiy, Denis},
-  title = {Coding-history effects on Qwen’s replacement scores depend on answer letters and program order},
-  year = {2026},
-  month = dec,
-  note = {Preprint v1.0.1; not peer reviewed},
-  url = {https://github.com/XGenic/ikea-effect}
-}
-```
-
 Machine-readable citation: [`CITATION.cff`](CITATION.cff).
-
-## Related preprints
-
-- [*Do LLM Agents Believe the Error Message? Stated Causes, Two Traps, and a Counted Stopping Rule*](https://github.com/XGenic/believe-the-error-message)
-- [*Entrenchment Over Simplicity: Goodman's “Grue” and In-Context Proxy Misgeneralization Under Distribution Shift*](https://github.com/XGenic/goodman-grue-entrenchment)
